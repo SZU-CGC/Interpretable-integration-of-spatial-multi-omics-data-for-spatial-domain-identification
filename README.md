@@ -1,2 +1,2 @@
-# Interpretable-integration-of-spatial-multi-omics-data-for-spatial-domain-identification
-Interpretable integration of spatial multi-omics data for spatial domain identification
+# SpaMINT
+Interpretable integration of spatial multi-omics data with generative topic modeling
